@@ -1,0 +1,13 @@
+{
+  "name": "myges-lite",
+  "version": "1.0.0",
+  "description": "Client léger MyGES (planning, notes, absences, projets…) basé sur l'API Kordis",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/main.ts",
+    "dev": "node --watch src/main.ts",
+    "test": "node --test test/"
+  }
+}
